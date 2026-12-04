@@ -1,0 +1,101 @@
+fashion_mnist_test_index,actual,predicted,correct
+9639,Pullover,Pullover,1
+6178,Bag,Bag,1
+735,Sandal,Sandal,1
+7141,T-shirt/top,T-shirt/top,1
+8704,Ankle boot,Ankle boot,1
+9627,Shirt,Shirt,1
+844,Dress,Coat,0
+9212,Shirt,Shirt,1
+9731,Shirt,Shirt,1
+9067,Pullover,Shirt,0
+1064,Coat,Coat,1
+9513,Shirt,Shirt,1
+6329,Shirt,Shirt,1
+1231,T-shirt/top,Shirt,0
+9578,Shirt,Shirt,1
+7381,Bag,Bag,1
+5029,T-shirt/top,T-shirt/top,1
+5052,Shirt,Coat,0
+7989,Trouser,Trouser,1
+4366,Pullover,Pullover,1
+368,Pullover,Pullover,1
+1131,Shirt,Coat,0
+5382,Coat,Shirt,0
+2342,Trouser,Trouser,1
+5488,Dress,T-shirt/top,0
+7901,Trouser,Trouser,1
+2407,Bag,Bag,1
+6469,Sandal,Sandal,1
+3928,Trouser,Trouser,1
+6736,Bag,Bag,1
+1089,Sneaker,Sneaker,1
+2629,Shirt,T-shirt/top,0
+4870,T-shirt/top,Shirt,0
+6142,Bag,Bag,1
+8027,Sandal,Sandal,1
+2209,Coat,Shirt,0
+7752,Coat,Coat,1
+6772,Ankle boot,Ankle boot,1
+9753,Sneaker,Sneaker,1
+4096,Coat,Coat,1
+7541,Bag,Bag,1
+6447,Coat,Coat,1
+8594,Coat,Coat,1
+6555,Ankle boot,Ankle boot,1
+7720,Ankle boot,Sneaker,0
+7996,Sneaker,Sneaker,1
+9502,T-shirt/top,Pullover,0
+2650,Pullover,Coat,0
+5306,Ankle boot,Ankle boot,1
+1529,Trouser,Trouser,1
+6213,Bag,Bag,1
+8638,Bag,Bag,1
+8702,Dress,Shirt,0
+2375,Coat,Coat,1
+9546,Shirt,Shirt,1
+7288,Pullover,Pullover,1
+3679,Bag,Bag,1
+5103,Trouser,Trouser,1
+3715,Coat,Coat,1
+6491,Dress,Shirt,0
+485,Sneaker,Sneaker,1
+7264,Dress,Dress,1
+407,Shirt,T-shirt/top,0
+4434,Dress,Dress,1
+7451,Pullover,Pullover,1
+736,T-shirt/top,Shirt,0
+9775,Pullover,Pullover,1
+7385,Coat,Coat,1
+81,Bag,Bag,1
+8575,Sandal,Sneaker,0
+8553,Sneaker,Sneaker,1
+8949,T-shirt/top,Pullover,0
+3236,T-shirt/top,Ankle boot,0
+4567,Ankle boot,Ankle boot,1
+8197,T-shirt/top,Shirt,0
+489,T-shirt/top,T-shirt/top,1
+7729,Pullover,Pullover,1
+2334,Coat,Coat,1
+2821,Sandal,Sandal,1
+8158,Bag,Bag,1
+3443,Trouser,Trouser,1
+4626,Sneaker,Sneaker,1
+44,Shirt,Coat,0
+4137,Trouser,Trouser,1
+1017,Ankle boot,Ankle boot,1
+9291,T-shirt/top,Shirt,0
+5144,T-shirt/top,Shirt,0
+2862,Sneaker,Sneaker,1
+9803,Bag,Bag,1
+7116,Trouser,Trouser,1
+46,Pullover,Shirt,0
+6446,Pullover,Pullover,1
+9542,Sandal,Sandal,1
+4428,Bag,Bag,1
+5531,Coat,Coat,1
+3812,Sneaker,Sneaker,1
+548,Shirt,Coat,0
+2959,Pullover,Pullover,1
+7608,Ankle boot,Ankle boot,1
+4728,Sandal,Sandal,1

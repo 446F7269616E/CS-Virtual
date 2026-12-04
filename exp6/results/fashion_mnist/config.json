@@ -1,0 +1,23 @@
+{
+  "mode": "fashion_mnist_transfer_learning",
+  "device": "cpu",
+  "python": "3.12.14",
+  "torch": "2.15.0",
+  "torchvision": "0.29.2",
+  "seed": 42,
+  "epochs": 10,
+  "batch_size": 16,
+  "divisor": 100,
+  "lr": 0.0001,
+  "train_size": 600,
+  "test_size": 100,
+  "input_shape": [
+    3,
+    299,
+    299
+  ],
+  "pretrained": true,
+  "imagenet_normalization": true,
+  "trainable_parameters": 21806058,
+  "threads": 4
+}

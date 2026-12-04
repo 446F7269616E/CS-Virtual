@@ -1,0 +1,36 @@
+Mode: fashion_mnist_transfer_learning
+Python 3.12.14 | torch 2.15.0 | torchvision 0.29.2 | cpu
+{
+  "mode": "fashion_mnist_transfer_learning",
+  "device": "cpu",
+  "python": "3.12.14",
+  "torch": "2.15.0",
+  "torchvision": "0.29.2",
+  "seed": 42,
+  "epochs": 10,
+  "batch_size": 16,
+  "divisor": 100,
+  "lr": 0.0001,
+  "train_size": 600,
+  "test_size": 100,
+  "input_shape": [
+    3,
+    299,
+    299
+  ],
+  "pretrained": true,
+  "imagenet_normalization": true,
+  "trainable_parameters": 21806058,
+  "threads": 4
+}
+Epoch 01/10 | train loss=1.5153, acc=0.5583 | test loss=1.1158, acc=0.6700 | 123.93s
+Epoch 02/10 | train loss=0.5568, acc=0.8533 | test loss=0.6443, acc=0.7400 | 129.79s
+Epoch 03/10 | train loss=0.3122, acc=0.9383 | test loss=0.6233, acc=0.7900 | 135.55s
+Epoch 04/10 | train loss=0.1681, acc=0.9600 | test loss=0.6865, acc=0.7500 | 142.01s
+Epoch 05/10 | train loss=0.1636, acc=0.9567 | test loss=0.6285, acc=0.8000 | 144.66s
+Epoch 06/10 | train loss=0.1589, acc=0.9583 | test loss=0.5792, acc=0.8300 | 146.33s
+Epoch 07/10 | train loss=0.0975, acc=0.9767 | test loss=0.5804, acc=0.8300 | 147.36s
+Epoch 08/10 | train loss=0.1022, acc=0.9733 | test loss=0.6945, acc=0.7500 | 149.04s
+Epoch 09/10 | train loss=0.0589, acc=0.9883 | test loss=0.7172, acc=0.7800 | 154.17s
+Epoch 10/10 | train loss=0.0744, acc=0.9833 | test loss=0.7884, acc=0.7400 | 150.10s
+Completed: results
