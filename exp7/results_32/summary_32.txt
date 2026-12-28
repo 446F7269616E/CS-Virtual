@@ -1,0 +1,12 @@
+Stage            Output (C,H,W)     Parameters
+conv1            64 x 16 x 16            9,408
+bn1              64 x 16 x 16              128
+relu             64 x 16 x 16                0
+maxpool          64 x 8 x 8                  0
+layer1           64 x 8 x 8            147,968
+layer2           128 x 4 x 4           525,568
+layer3           256 x 2 x 2         2,099,712
+layer4           512 x 1 x 1         8,393,728
+avgpool          512 x 1 x 1                 0
+fc               10                      5,130
+Trainable parameters: 11,181,642
